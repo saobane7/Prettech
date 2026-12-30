@@ -1,12 +1,9 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <title>PrêtTech - Accueil</title>
-</head>
-<body>
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - PrêtTech{% endblock %}
+
+{% block body %}
     <h1>PrêtTech</h1>
-    <p>Gestion du prêt de matériel de l'école.</p>
-    <p><a href="{{ path('materiel_index') }}">Voir les matériels</a></p>
-</body>
-</html>
+    <p class="lead">Gestion du prêt de matériel de l'école.</p>
+    <a class="btn btn-primary" href="{{ path('materiel_index') }}">Voir les matériels</a>
+{% endblock %}
